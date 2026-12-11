@@ -7,9 +7,7 @@ from typer.testing import CliRunner
 
 from chamberloop.cli import app
 
-SCENARIO = (
-    Path(__file__).resolve().parents[1] / "benchmarks/scenarios/db_pool_exhaustion.json"
-)
+SCENARIO = Path(__file__).resolve().parents[1] / "benchmarks/scenarios/db_pool_exhaustion.json"
 
 
 def test_baseline_command() -> None:

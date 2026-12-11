@@ -71,9 +71,7 @@ def run_baseline(
         completed=completed,
         attempts=attempts,
         prediction=prediction,
-        correct=(prediction == incident.ground_truth)
-        if completed and prediction
-        else None,
+        correct=(prediction == incident.ground_truth) if completed and prediction else None,
         total_step_calls=sum(calls.values()),
         repeated_step_calls=sum(max(0, count - 1) for count in calls.values()),
         failures=tuple(failures),

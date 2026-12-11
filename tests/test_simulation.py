@@ -7,9 +7,7 @@ import pytest
 
 from chamberloop.simulation.fixtures import load_scenario
 
-SCENARIO = (
-    Path(__file__).resolve().parents[1] / "benchmarks/scenarios/db_pool_exhaustion.json"
-)
+SCENARIO = Path(__file__).resolve().parents[1] / "benchmarks/scenarios/db_pool_exhaustion.json"
 
 
 def test_load_scenario() -> None:

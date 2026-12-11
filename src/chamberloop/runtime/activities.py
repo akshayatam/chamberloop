@@ -5,6 +5,7 @@ from typing import Any
 from temporalio import activity
 from temporalio.exceptions import ApplicationError
 
+from chamberloop.agents.providers import investigate
 from chamberloop.simulation.tools import diagnose as rank_root_cause
 
 
@@ -35,9 +36,7 @@ def run_step(step: str, payload: dict[str, Any], attempt: int) -> dict[str, Any]
         def items(key: str) -> tuple[Observation, ...]:
             return tuple(Observation(**observation) for observation in payload[key])
 
-        prediction = rank_root_cause(
-            items("metrics"), items("logs"), items("deployments")
-        )
+        prediction = rank_root_cause(items("metrics"), items("logs"), items("deployments"))
         return {"attempts": attempt, "prediction": prediction}
     raise ValueError(f"Unknown activity: {step}")
 
@@ -59,7 +58,20 @@ async def check_deployments(payload: dict[str, Any]) -> dict[str, Any]:
 
 @activity.defn(name="diagnose")
 async def diagnose(payload: dict[str, Any]) -> dict[str, Any]:
-    return run_step("diagnose", payload, activity.info().attempt)
+    # Keep failure injection and attempt counting consistent with Phase 2.
+    attempt = activity.info().attempt
+    if payload.get("provider", "heuristic") == "heuristic":
+        return run_step("diagnose", payload, attempt)
+    if payload.get("fail_step") == "diagnose" and attempt <= payload.get("fail_count", 0):
+        raise ApplicationError(
+            f"Injected failure in diagnose (invocation {attempt})", type="InjectedFailure"
+        )
+    result = await investigate(payload)
+    return {
+        "attempts": attempt,
+        "prediction": result.root_cause,
+        "rca": result.model_dump(),
+    }
 
 
 ACTIVITIES = [collect_metrics, collect_logs, check_deployments, diagnose]

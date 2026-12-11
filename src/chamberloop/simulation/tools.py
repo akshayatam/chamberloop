@@ -25,7 +25,5 @@ def diagnose(
     del metrics, deployments
     if not logs:
         return None
-    most_likely = min(
-        logs, key=lambda obs: (-obs.severity, obs.timestamp_ms, obs.service)
-    )
+    most_likely = min(logs, key=lambda obs: (-obs.severity, obs.timestamp_ms, obs.service))
     return most_likely.service

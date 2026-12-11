@@ -26,6 +26,7 @@ class InvestigationWorkflow:
         failures: list[str] = []
         evidence: dict[str, list[dict[str, Any]]] = {}
         prediction = None
+        rca = None
         completed = False
 
         for step in STEPS:
@@ -36,11 +37,13 @@ class InvestigationWorkflow:
             }
             if step == "diagnose":
                 args.update(evidence)
+                args["provider"] = request.get("provider", "heuristic")
+                args["model"] = request.get("model")
             try:
                 result = await workflow.execute_activity(
                     step,
                     args,
-                    start_to_close_timeout=timedelta(seconds=15),
+                    start_to_close_timeout=timedelta(seconds=45 if step == "diagnose" else 15),
                     retry_policy=policy,
                     result_type=dict,
                 )
@@ -52,6 +55,7 @@ class InvestigationWorkflow:
                     )
                 if step == "diagnose":
                     prediction = result["prediction"]
+                    rca = result.get("rca")
                     completed = True
                 else:
                     key = {
@@ -77,6 +81,7 @@ class InvestigationWorkflow:
             "incident_id": request["incident_id"],
             "completed": completed,
             "prediction": prediction,
+            "rca": rca,
             "total_step_calls": sum(calls.values()),
             "repeated_step_calls": sum(max(0, n - 1) for n in calls.values()),
             "step_calls": calls,
