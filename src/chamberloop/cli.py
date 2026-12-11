@@ -35,9 +35,7 @@ def doctor() -> None:
 
 @app.command()
 def baseline(
-    scenario: Path = typer.Option(
-        ..., exists=True, dir_okay=False, help="Scenario JSON file"
-    ),
+    scenario: Path = typer.Option(..., exists=True, dir_okay=False, help="Scenario JSON file"),
     fail_step: str | None = typer.Option(None, help="Activity to fail initially"),
     fail_count: int = typer.Option(1, min=0, help="Number of injected failures"),
     max_attempts: int = typer.Option(2, min=1, help="Whole-run retry limit"),
@@ -60,9 +58,7 @@ def worker() -> None:
 
 @app.command()
 def durable(
-    scenario: Path = typer.Option(
-        ..., exists=True, dir_okay=False, help="Scenario JSON file"
-    ),
+    scenario: Path = typer.Option(..., exists=True, dir_okay=False, help="Scenario JSON file"),
     fail_step: str | None = typer.Option(None, help="Activity to fail initially"),
     fail_count: int = typer.Option(0, min=0, help="Number of injected failures"),
     max_attempts: int = typer.Option(2, min=1, help="Per-activity attempt limit"),

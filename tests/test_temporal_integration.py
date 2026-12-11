@@ -17,9 +17,7 @@ pytestmark = pytest.mark.skipif(
     os.getenv("CHAMBERLOOP_TEMPORAL_INTEGRATION") != "1",
     reason="Set CHAMBERLOOP_TEMPORAL_INTEGRATION=1 with Temporal dev server running",
 )
-SCENARIO = (
-    Path(__file__).resolve().parents[1] / "benchmarks/scenarios/db_pool_exhaustion.json"
-)
+SCENARIO = Path(__file__).resolve().parents[1] / "benchmarks/scenarios/db_pool_exhaustion.json"
 
 
 async def exercise() -> None:

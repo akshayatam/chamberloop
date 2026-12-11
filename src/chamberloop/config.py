@@ -12,8 +12,6 @@ class Settings:
     @classmethod
     def from_env(cls) -> Settings:
         return cls(
-            temporal_address=os.getenv(
-                "CHAMBERLOOP_TEMPORAL_ADDRESS", "localhost:7233"
-            ),
+            temporal_address=os.getenv("CHAMBERLOOP_TEMPORAL_ADDRESS", "localhost:7233"),
             log_level=os.getenv("CHAMBERLOOP_LOG_LEVEL", "INFO").upper(),
         )
