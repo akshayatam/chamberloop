@@ -1,0 +1,70 @@
+{
+  "incident_id": "queue-backlog-001",
+  "services": [
+    "gateway",
+    "orders",
+    "worker",
+    "queue"
+  ],
+  "ground_truth": "queue",
+  "metrics": [
+    {
+      "service": "queue",
+      "timestamp_ms": 100,
+      "severity": 10,
+      "message": "metric anomaly: queue consumers stalled"
+    },
+    {
+      "service": "worker",
+      "timestamp_ms": 160,
+      "severity": 8,
+      "message": "metric anomaly: job lease timeout"
+    },
+    {
+      "service": "orders",
+      "timestamp_ms": 250,
+      "severity": 7,
+      "message": "metric anomaly: order fulfillment delayed"
+    },
+    {
+      "service": "gateway",
+      "timestamp_ms": 320,
+      "severity": 6,
+      "message": "metric anomaly: pending orders increasing"
+    }
+  ],
+  "logs": [
+    {
+      "service": "queue",
+      "timestamp_ms": 100,
+      "severity": 10,
+      "message": "queue consumers stalled"
+    },
+    {
+      "service": "worker",
+      "timestamp_ms": 160,
+      "severity": 8,
+      "message": "job lease timeout"
+    },
+    {
+      "service": "orders",
+      "timestamp_ms": 250,
+      "severity": 7,
+      "message": "order fulfillment delayed"
+    },
+    {
+      "service": "gateway",
+      "timestamp_ms": 320,
+      "severity": 6,
+      "message": "pending orders increasing"
+    }
+  ],
+  "deployments": [
+    {
+      "service": "worker",
+      "timestamp_ms": 50,
+      "severity": 1,
+      "message": "unrelated worker deploy"
+    }
+  ]
+}

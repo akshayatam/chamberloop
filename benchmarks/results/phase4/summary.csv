@@ -1,0 +1,9 @@
+runtime,failure_step,failure_count,trials,completion_rate,rca_accuracy_all,mean_step_calls,mean_repeated_calls,median_elapsed_ms,p95_elapsed_ms
+baseline,collect_logs,1,25,1,1,6,2,0.02,0.043
+baseline,collect_logs,2,25,0,0,4,2,0.011,0.04
+baseline,diagnose,1,25,1,1,8,4,0.037,0.056
+baseline,none,0,25,1,1,4,0,0.015,0.017
+durable,collect_logs,1,25,1,1,5,1,1048.492,1059.17
+durable,collect_logs,2,25,0,0,3,1,1035.553,1043.832
+durable,diagnose,1,25,1,1,5,1,1044.659,1063.201
+durable,none,0,25,1,1,4,0,31.95,42.88

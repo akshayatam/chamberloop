@@ -1,0 +1,4352 @@
+[
+  {
+    "scenario": "db-pool-001",
+    "runtime": "baseline",
+    "seed": 44,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 0.017,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "durable",
+    "seed": 44,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 163.69,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "durable",
+    "seed": 43,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 22.29,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "baseline",
+    "seed": 43,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 0.029,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "baseline",
+    "seed": 43,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 0.017,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "durable",
+    "seed": 43,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 1039.976,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "durable",
+    "seed": 46,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 1043.521,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "baseline",
+    "seed": 46,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 0.068,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "baseline",
+    "seed": 42,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 0.016,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "durable",
+    "seed": 42,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 1037.108,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "durable",
+    "seed": 42,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 1055.791,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "baseline",
+    "seed": 42,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 0.021,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "baseline",
+    "seed": 43,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 0.006,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "durable",
+    "seed": 43,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 35.433,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "durable",
+    "seed": 42,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 1045.674,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "baseline",
+    "seed": 42,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 0.02,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "baseline",
+    "seed": 42,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.006,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "durable",
+    "seed": 42,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1036.877,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "durable",
+    "seed": 45,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1043.832,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "baseline",
+    "seed": 45,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.016,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "baseline",
+    "seed": 45,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 0.008,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "durable",
+    "seed": 45,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 1059.17,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "durable",
+    "seed": 42,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 1052.883,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "baseline",
+    "seed": 42,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 0.021,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "baseline",
+    "seed": 42,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.006,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "durable",
+    "seed": 42,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1035.157,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "durable",
+    "seed": 43,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1036.166,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "baseline",
+    "seed": 43,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.04,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "baseline",
+    "seed": 44,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 0.018,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "durable",
+    "seed": 44,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 1050.65,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "durable",
+    "seed": 42,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 1038.922,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "baseline",
+    "seed": 42,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 0.037,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "baseline",
+    "seed": 45,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 0.013,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "durable",
+    "seed": 45,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 1047.877,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "durable",
+    "seed": 44,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 1049.036,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "baseline",
+    "seed": 44,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 0.028,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "baseline",
+    "seed": 43,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.01,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "durable",
+    "seed": 43,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1038.8,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "durable",
+    "seed": 44,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1046.142,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "baseline",
+    "seed": 44,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.022,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "baseline",
+    "seed": 42,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 0.012,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "durable",
+    "seed": 42,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 1063.149,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "durable",
+    "seed": 43,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 28.225,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "baseline",
+    "seed": 43,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 0.016,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "baseline",
+    "seed": 44,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 0.01,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "durable",
+    "seed": 44,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 1042.526,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "durable",
+    "seed": 43,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1041.463,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "baseline",
+    "seed": 43,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.018,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "baseline",
+    "seed": 42,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 0.009,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "durable",
+    "seed": 42,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 31.95,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "durable",
+    "seed": 46,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 1052.983,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "baseline",
+    "seed": 46,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 0.056,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "baseline",
+    "seed": 45,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 0.013,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "durable",
+    "seed": 45,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 35.432,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "durable",
+    "seed": 43,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 1051.109,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "baseline",
+    "seed": 43,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 0.022,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "baseline",
+    "seed": 44,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 0.022,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "durable",
+    "seed": 44,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 1063.201,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "durable",
+    "seed": 45,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 1056.769,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "baseline",
+    "seed": 45,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 0.02,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "baseline",
+    "seed": 45,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 0.007,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "durable",
+    "seed": 45,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 1034.512,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "durable",
+    "seed": 44,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 1042.12,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "baseline",
+    "seed": 44,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 0.044,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "baseline",
+    "seed": 46,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.01,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "durable",
+    "seed": 46,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1032.348,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "durable",
+    "seed": 45,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 30.815,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "baseline",
+    "seed": 45,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 0.017,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "baseline",
+    "seed": 46,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 0.011,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "durable",
+    "seed": 46,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 1035.993,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "durable",
+    "seed": 46,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 26.87,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "baseline",
+    "seed": 46,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 0.016,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "baseline",
+    "seed": 45,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.011,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "durable",
+    "seed": 45,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1035.553,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "durable",
+    "seed": 44,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 1045.877,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "baseline",
+    "seed": 44,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 0.04,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "baseline",
+    "seed": 42,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 0.012,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "durable",
+    "seed": 42,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 1044.659,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "durable",
+    "seed": 44,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 1044.703,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "baseline",
+    "seed": 44,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 0.046,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "baseline",
+    "seed": 43,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.009,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "durable",
+    "seed": 43,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1032.989,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "durable",
+    "seed": 45,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 36.222,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "baseline",
+    "seed": 45,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 0.016,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "baseline",
+    "seed": 46,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.011,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "durable",
+    "seed": 46,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1027.982,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "durable",
+    "seed": 42,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 42.88,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "baseline",
+    "seed": 42,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 0.015,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "baseline",
+    "seed": 45,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.013,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "durable",
+    "seed": 45,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1031.992,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "durable",
+    "seed": 43,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 1042.135,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "baseline",
+    "seed": 43,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 0.034,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "baseline",
+    "seed": 43,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 0.011,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "durable",
+    "seed": 43,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 34.685,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "durable",
+    "seed": 42,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 23.787,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "baseline",
+    "seed": 42,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 0.017,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "baseline",
+    "seed": 44,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 0.01,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "durable",
+    "seed": 44,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 1036.929,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "durable",
+    "seed": 46,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 1054.786,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "baseline",
+    "seed": 46,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 0.043,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "baseline",
+    "seed": 46,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.009,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "durable",
+    "seed": 46,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1034.805,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "durable",
+    "seed": 43,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 1046.966,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "baseline",
+    "seed": 43,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 0.043,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "baseline",
+    "seed": 44,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 0.013,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "durable",
+    "seed": 44,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 35.051,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "durable",
+    "seed": 43,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 1042.631,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "baseline",
+    "seed": 43,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 0.036,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "baseline",
+    "seed": 43,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.01,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "durable",
+    "seed": 43,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1034.461,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "durable",
+    "seed": 45,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1037.945,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "baseline",
+    "seed": 45,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.035,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "baseline",
+    "seed": 45,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.01,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "durable",
+    "seed": 45,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1036.724,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "durable",
+    "seed": 45,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 1040.544,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "baseline",
+    "seed": 45,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 0.046,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "baseline",
+    "seed": 44,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 0.013,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "durable",
+    "seed": 44,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 34.642,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "durable",
+    "seed": 44,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 24.055,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "baseline",
+    "seed": 44,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 0.017,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "baseline",
+    "seed": 46,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 0.005,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "durable",
+    "seed": 46,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 23.797,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "durable",
+    "seed": 42,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 1088.558,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "baseline",
+    "seed": 42,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 0.042,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "baseline",
+    "seed": 43,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 0.013,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "durable",
+    "seed": 43,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 1044.994,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "durable",
+    "seed": 44,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 1041.246,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "baseline",
+    "seed": 44,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 0.043,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "baseline",
+    "seed": 44,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 0.013,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "durable",
+    "seed": 44,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 32.784,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "durable",
+    "seed": 46,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1033.821,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "baseline",
+    "seed": 46,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.032,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "baseline",
+    "seed": 46,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.01,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "durable",
+    "seed": 46,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1038.574,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "durable",
+    "seed": 45,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 33.454,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "baseline",
+    "seed": 45,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 0.017,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "baseline",
+    "seed": 42,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 0.011,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "durable",
+    "seed": 42,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 1031.067,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "durable",
+    "seed": 42,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 31.1,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "baseline",
+    "seed": 42,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 0.015,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "baseline",
+    "seed": 42,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 0.005,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "durable",
+    "seed": 42,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 22.621,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "durable",
+    "seed": 42,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1024.456,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "baseline",
+    "seed": 42,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.027,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "baseline",
+    "seed": 44,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.011,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "durable",
+    "seed": 44,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1032.031,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "durable",
+    "seed": 45,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 1040.785,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "baseline",
+    "seed": 45,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 0.026,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "baseline",
+    "seed": 45,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 0.009,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "durable",
+    "seed": 45,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 1047.95,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "durable",
+    "seed": 46,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 1043.422,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "baseline",
+    "seed": 46,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 0.046,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "baseline",
+    "seed": 42,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 0.016,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "durable",
+    "seed": 42,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 1048.58,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "durable",
+    "seed": 43,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 1052.008,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "baseline",
+    "seed": 43,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 0.028,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "baseline",
+    "seed": 46,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 0.009,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "durable",
+    "seed": 46,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 28.36,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "durable",
+    "seed": 44,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1033.803,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "baseline",
+    "seed": 44,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.037,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "baseline",
+    "seed": 46,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 0.015,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "durable",
+    "seed": 46,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 33.523,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "durable",
+    "seed": 46,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 1036.437,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "baseline",
+    "seed": 46,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 0.048,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "baseline",
+    "seed": 44,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 0.013,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "durable",
+    "seed": 44,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 1043.768,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "durable",
+    "seed": 45,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 1046.459,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "baseline",
+    "seed": 45,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 0.048,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "baseline",
+    "seed": 44,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.012,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "durable",
+    "seed": 44,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1039.595,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "durable",
+    "seed": 46,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 35.313,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "baseline",
+    "seed": 46,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 0.017,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "baseline",
+    "seed": 46,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 0.012,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "db-pool-001",
+    "runtime": "durable",
+    "seed": 46,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "database",
+    "correct": true,
+    "elapsed_ms": 1041.285,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "durable",
+    "seed": 42,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1038.047,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "baseline",
+    "seed": 42,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.04,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "baseline",
+    "seed": 43,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 0.02,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "durable",
+    "seed": 43,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 1052.116,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "durable",
+    "seed": 46,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 1045.033,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "payment-throttle-001",
+    "runtime": "baseline",
+    "seed": 46,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "payment",
+    "correct": true,
+    "elapsed_ms": 0.051,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "baseline",
+    "seed": 43,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 0.014,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "durable",
+    "seed": 43,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 1047.549,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "durable",
+    "seed": 45,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 1049.277,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "baseline",
+    "seed": 45,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 0.029,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "baseline",
+    "seed": 44,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.01,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "durable",
+    "seed": 44,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1034.236,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "durable",
+    "seed": 45,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 1045.159,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "baseline",
+    "seed": 45,
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 0.048,
+    "total_step_calls": 8,
+    "repeated_step_calls": 4,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 2,
+      "diagnose": 2
+    },
+    "failure_messages": [
+      "Injected failure in diagnose (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "baseline",
+    "seed": 43,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 0.013,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "durable",
+    "seed": 43,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "cache",
+    "correct": true,
+    "elapsed_ms": 1048.492,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "durable",
+    "seed": 42,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 1039.982,
+    "total_step_calls": 3,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 0,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "cache-eviction-001",
+    "runtime": "baseline",
+    "seed": 42,
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "completed": false,
+    "prediction": null,
+    "correct": false,
+    "elapsed_ms": 0.037,
+    "total_step_calls": 4,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 0,
+      "diagnose": 0
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)",
+      "Injected failure in collect_logs (invocation 2)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "baseline",
+    "seed": 46,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 0.017,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "durable",
+    "seed": 46,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 1048.97,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "durable",
+    "seed": 45,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 29.863,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "baseline",
+    "seed": 45,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 0.015,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "baseline",
+    "seed": 46,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 0.01,
+    "total_step_calls": 6,
+    "repeated_step_calls": 2,
+    "step_calls": {
+      "collect_metrics": 2,
+      "collect_logs": 2,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "auth-expiry-001",
+    "runtime": "durable",
+    "seed": 46,
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "completed": true,
+    "prediction": "auth",
+    "correct": true,
+    "elapsed_ms": 1041.939,
+    "total_step_calls": 5,
+    "repeated_step_calls": 1,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 2,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": [
+      "Injected failure in collect_logs (invocation 1)"
+    ]
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "durable",
+    "seed": 43,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 27.443,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "check_deployments": 1,
+      "collect_logs": 1,
+      "collect_metrics": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  },
+  {
+    "scenario": "queue-backlog-001",
+    "runtime": "baseline",
+    "seed": 43,
+    "failure_step": null,
+    "failure_count": 0,
+    "completed": true,
+    "prediction": "queue",
+    "correct": true,
+    "elapsed_ms": 0.016,
+    "total_step_calls": 4,
+    "repeated_step_calls": 0,
+    "step_calls": {
+      "collect_metrics": 1,
+      "collect_logs": 1,
+      "check_deployments": 1,
+      "diagnose": 1
+    },
+    "failure_messages": []
+  }
+]

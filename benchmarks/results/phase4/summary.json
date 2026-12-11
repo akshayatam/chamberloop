@@ -1,0 +1,98 @@
+[
+  {
+    "runtime": "baseline",
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "trials": 25,
+    "completion_rate": 1,
+    "rca_accuracy_all": 1,
+    "mean_step_calls": 6,
+    "mean_repeated_calls": 2,
+    "median_elapsed_ms": 0.02,
+    "p95_elapsed_ms": 0.043
+  },
+  {
+    "runtime": "baseline",
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "trials": 25,
+    "completion_rate": 0,
+    "rca_accuracy_all": 0,
+    "mean_step_calls": 4,
+    "mean_repeated_calls": 2,
+    "median_elapsed_ms": 0.011,
+    "p95_elapsed_ms": 0.04
+  },
+  {
+    "runtime": "baseline",
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "trials": 25,
+    "completion_rate": 1,
+    "rca_accuracy_all": 1,
+    "mean_step_calls": 8,
+    "mean_repeated_calls": 4,
+    "median_elapsed_ms": 0.037,
+    "p95_elapsed_ms": 0.056
+  },
+  {
+    "runtime": "baseline",
+    "failure_step": "none",
+    "failure_count": 0,
+    "trials": 25,
+    "completion_rate": 1,
+    "rca_accuracy_all": 1,
+    "mean_step_calls": 4,
+    "mean_repeated_calls": 0,
+    "median_elapsed_ms": 0.015,
+    "p95_elapsed_ms": 0.017
+  },
+  {
+    "runtime": "durable",
+    "failure_step": "collect_logs",
+    "failure_count": 1,
+    "trials": 25,
+    "completion_rate": 1,
+    "rca_accuracy_all": 1,
+    "mean_step_calls": 5,
+    "mean_repeated_calls": 1,
+    "median_elapsed_ms": 1048.492,
+    "p95_elapsed_ms": 1059.17
+  },
+  {
+    "runtime": "durable",
+    "failure_step": "collect_logs",
+    "failure_count": 2,
+    "trials": 25,
+    "completion_rate": 0,
+    "rca_accuracy_all": 0,
+    "mean_step_calls": 3,
+    "mean_repeated_calls": 1,
+    "median_elapsed_ms": 1035.553,
+    "p95_elapsed_ms": 1043.832
+  },
+  {
+    "runtime": "durable",
+    "failure_step": "diagnose",
+    "failure_count": 1,
+    "trials": 25,
+    "completion_rate": 1,
+    "rca_accuracy_all": 1,
+    "mean_step_calls": 5,
+    "mean_repeated_calls": 1,
+    "median_elapsed_ms": 1044.659,
+    "p95_elapsed_ms": 1063.201
+  },
+  {
+    "runtime": "durable",
+    "failure_step": "none",
+    "failure_count": 0,
+    "trials": 25,
+    "completion_rate": 1,
+    "rca_accuracy_all": 1,
+    "mean_step_calls": 4,
+    "mean_repeated_calls": 0,
+    "median_elapsed_ms": 31.95,
+    "p95_elapsed_ms": 42.88
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "incident_id": "payment-throttle-001",
+  "services": [
+    "gateway",
+    "checkout",
+    "payment",
+    "audit"
+  ],
+  "ground_truth": "payment",
+  "metrics": [
+    {
+      "service": "payment",
+      "timestamp_ms": 100,
+      "severity": 10,
+      "message": "metric anomaly: third-party gateway throttling"
+    },
+    {
+      "service": "checkout",
+      "timestamp_ms": 200,
+      "severity": 8,
+      "message": "metric anomaly: payments rejected"
+    },
+    {
+      "service": "gateway",
+      "timestamp_ms": 300,
+      "severity": 7,
+      "message": "metric anomaly: failed checkouts"
+    },
+    {
+      "service": "audit",
+      "timestamp_ms": 360,
+      "severity": 2,
+      "message": "metric anomaly: normal audit sink"
+    }
+  ],
+  "logs": [
+    {
+      "service": "payment",
+      "timestamp_ms": 100,
+      "severity": 10,
+      "message": "third-party gateway throttling"
+    },
+    {
+      "service": "checkout",
+      "timestamp_ms": 200,
+      "severity": 8,
+      "message": "payments rejected"
+    },
+    {
+      "service": "gateway",
+      "timestamp_ms": 300,
+      "severity": 7,
+      "message": "failed checkouts"
+    },
+    {
+      "service": "audit",
+      "timestamp_ms": 360,
+      "severity": 2,
+      "message": "normal audit sink"
+    }
+  ],
+  "deployments": [
+    {
+      "service": "checkout",
+      "timestamp_ms": 50,
+      "severity": 1,
+      "message": "unrelated checkout deploy"
+    }
+  ]
+}
