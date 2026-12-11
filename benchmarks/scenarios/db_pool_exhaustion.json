@@ -1,0 +1,70 @@
+{
+  "incident_id": "db-pool-001",
+  "services": [
+    "frontend",
+    "checkout",
+    "payment",
+    "database"
+  ],
+  "ground_truth": "database",
+  "metrics": [
+    {
+      "service": "frontend",
+      "timestamp_ms": 400,
+      "severity": 6,
+      "message": "p95 request latency high"
+    },
+    {
+      "service": "checkout",
+      "timestamp_ms": 300,
+      "severity": 7,
+      "message": "checkout latency high"
+    },
+    {
+      "service": "payment",
+      "timestamp_ms": 200,
+      "severity": 8,
+      "message": "payment requests timing out"
+    },
+    {
+      "service": "database",
+      "timestamp_ms": 100,
+      "severity": 9,
+      "message": "connection pool saturation"
+    }
+  ],
+  "logs": [
+    {
+      "service": "database",
+      "timestamp_ms": 100,
+      "severity": 10,
+      "message": "connection pool exhausted"
+    },
+    {
+      "service": "payment",
+      "timestamp_ms": 200,
+      "severity": 8,
+      "message": "upstream database timeout"
+    },
+    {
+      "service": "checkout",
+      "timestamp_ms": 300,
+      "severity": 7,
+      "message": "payment call timed out"
+    },
+    {
+      "service": "frontend",
+      "timestamp_ms": 400,
+      "severity": 6,
+      "message": "checkout response delayed"
+    }
+  ],
+  "deployments": [
+    {
+      "service": "frontend",
+      "timestamp_ms": 50,
+      "severity": 1,
+      "message": "unrelated frontend deploy"
+    }
+  ]
+}

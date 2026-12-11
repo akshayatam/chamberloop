@@ -43,3 +43,17 @@ See [docs/architecture.md](docs/architecture.md).
 ## Attribution
 
 The name loosely references the test chambers and repeatable experiments in *Portal 2*. This is an independent engineering project, not affiliated with Valve or Traversal.
+
+## Phase 1: Baseline investigation
+
+Run a deterministic incident investigation with an optional injected failure:
+
+```bash
+uv run chamberloop baseline \
+  --scenario benchmarks/scenarios/db_pool_exhaustion.json \
+  --fail-step diagnose --fail-count 1 --max-attempts 2
+```
+
+The command prints structured JSON including completion status, retries,
+per-step invocations and repeated attempts. For implementation details and
+limitations, see [Baseline methodology](docs/methodology.md).

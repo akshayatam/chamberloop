@@ -1,13 +1,17 @@
 """Command-line interface for ChamberLoop."""
 
+import json
+from pathlib import Path
+
 import typer
 
 from chamberloop import __version__
 from chamberloop.config import Settings
+from chamberloop.runtime.baseline import run_baseline
+from chamberloop.simulation.fixtures import load_scenario
 
 app = typer.Typer(
-    help="Fault-tolerant AI incident investigation experiments.",
-    no_args_is_help=True,
+    help="Fault-tolerant AI incident investigation experiments.", no_args_is_help=True
 )
 
 
@@ -24,3 +28,22 @@ def doctor() -> None:
     typer.echo(f"Temporal address: {settings.temporal_address}")
     typer.echo(f"Log level: {settings.log_level}")
     typer.echo("Status: configuration OK (external services not checked)")
+
+
+@app.command()
+def baseline(
+    scenario: Path = typer.Option(
+        ..., exists=True, dir_okay=False, help="Scenario JSON file"
+    ),
+    fail_step: str | None = typer.Option(None, help="Activity to fail initially"),
+    fail_count: int = typer.Option(1, min=0, help="Number of injected failures"),
+    max_attempts: int = typer.Option(2, min=1, help="Whole-run retry limit"),
+) -> None:
+    """Run a deterministic whole-investigation retry experiment."""
+    incident = load_scenario(scenario)
+    result = run_baseline(
+        incident, fail_step=fail_step, fail_count=fail_count, max_attempts=max_attempts
+    )
+    typer.echo(json.dumps(result.to_dict(), indent=2))
+    if not result.completed:
+        raise typer.Exit(code=1)
