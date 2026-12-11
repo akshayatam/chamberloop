@@ -1,0 +1,70 @@
+{
+  "incident_id": "auth-expiry-001",
+  "services": [
+    "gateway",
+    "checkout",
+    "auth",
+    "database"
+  ],
+  "ground_truth": "auth",
+  "metrics": [
+    {
+      "service": "auth",
+      "timestamp_ms": 110,
+      "severity": 10,
+      "message": "metric anomaly: signing credentials expired"
+    },
+    {
+      "service": "checkout",
+      "timestamp_ms": 180,
+      "severity": 8,
+      "message": "metric anomaly: authentication failures"
+    },
+    {
+      "service": "gateway",
+      "timestamp_ms": 270,
+      "severity": 7,
+      "message": "metric anomaly: 401 requests increased"
+    },
+    {
+      "service": "database",
+      "timestamp_ms": 340,
+      "severity": 2,
+      "message": "metric anomaly: normal database request volume"
+    }
+  ],
+  "logs": [
+    {
+      "service": "auth",
+      "timestamp_ms": 110,
+      "severity": 10,
+      "message": "signing credentials expired"
+    },
+    {
+      "service": "checkout",
+      "timestamp_ms": 180,
+      "severity": 8,
+      "message": "authentication failures"
+    },
+    {
+      "service": "gateway",
+      "timestamp_ms": 270,
+      "severity": 7,
+      "message": "401 requests increased"
+    },
+    {
+      "service": "database",
+      "timestamp_ms": 340,
+      "severity": 2,
+      "message": "normal database request volume"
+    }
+  ],
+  "deployments": [
+    {
+      "service": "gateway",
+      "timestamp_ms": 40,
+      "severity": 1,
+      "message": "unrelated gateway deploy"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "incident_id": "cache-eviction-001",
+  "services": [
+    "frontend",
+    "catalog",
+    "cache",
+    "database"
+  ],
+  "ground_truth": "cache",
+  "metrics": [
+    {
+      "service": "cache",
+      "timestamp_ms": 90,
+      "severity": 10,
+      "message": "metric anomaly: cache eviction storm"
+    },
+    {
+      "service": "catalog",
+      "timestamp_ms": 140,
+      "severity": 8,
+      "message": "metric anomaly: cache misses increased"
+    },
+    {
+      "service": "database",
+      "timestamp_ms": 210,
+      "severity": 7,
+      "message": "metric anomaly: backing store overloaded"
+    },
+    {
+      "service": "frontend",
+      "timestamp_ms": 300,
+      "severity": 6,
+      "message": "metric anomaly: catalog page slow"
+    }
+  ],
+  "logs": [
+    {
+      "service": "cache",
+      "timestamp_ms": 90,
+      "severity": 10,
+      "message": "cache eviction storm"
+    },
+    {
+      "service": "catalog",
+      "timestamp_ms": 140,
+      "severity": 8,
+      "message": "cache misses increased"
+    },
+    {
+      "service": "database",
+      "timestamp_ms": 210,
+      "severity": 7,
+      "message": "backing store overloaded"
+    },
+    {
+      "service": "frontend",
+      "timestamp_ms": 300,
+      "severity": 6,
+      "message": "catalog page slow"
+    }
+  ],
+  "deployments": [
+    {
+      "service": "catalog",
+      "timestamp_ms": 30,
+      "severity": 1,
+      "message": "unrelated catalog deploy"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "incident_id": "auth-expiry-001",
+    "provider": "openai",
+    "model": "gpt-4.1-mini",
+    "prediction": null,
+    "correct": false,
+    "confidence_uncalibrated": null,
+    "evidence_count": 0,
+    "elapsed_ms": 622.06,
+    "valid_output": false,
+    "error": "RuntimeError: OPENAI_API_KEY is required for the openai provider"
+  },
+  {
+    "incident_id": "cache-eviction-001",
+    "provider": "openai",
+    "model": "gpt-4.1-mini",
+    "prediction": null,
+    "correct": false,
+    "confidence_uncalibrated": null,
+    "evidence_count": 0,
+    "elapsed_ms": 0.022,
+    "valid_output": false,
+    "error": "RuntimeError: OPENAI_API_KEY is required for the openai provider"
+  },
+  {
+    "incident_id": "db-pool-001",
+    "provider": "openai",
+    "model": "gpt-4.1-mini",
+    "prediction": null,
+    "correct": false,
+    "confidence_uncalibrated": null,
+    "evidence_count": 0,
+    "elapsed_ms": 0.013,
+    "valid_output": false,
+    "error": "RuntimeError: OPENAI_API_KEY is required for the openai provider"
+  },
+  {
+    "incident_id": "payment-throttle-001",
+    "provider": "openai",
+    "model": "gpt-4.1-mini",
+    "prediction": null,
+    "correct": false,
+    "confidence_uncalibrated": null,
+    "evidence_count": 0,
+    "elapsed_ms": 0.011,
+    "valid_output": false,
+    "error": "RuntimeError: OPENAI_API_KEY is required for the openai provider"
+  },
+  {
+    "incident_id": "queue-backlog-001",
+    "provider": "openai",
+    "model": "gpt-4.1-mini",
+    "prediction": null,
+    "correct": false,
+    "confidence_uncalibrated": null,
+    "evidence_count": 0,
+    "elapsed_ms": 0.011,
+    "valid_output": false,
+    "error": "RuntimeError: OPENAI_API_KEY is required for the openai provider"
+  }
+]

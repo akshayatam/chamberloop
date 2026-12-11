@@ -1,0 +1,17 @@
+{
+  "runtimes": [
+    "baseline",
+    "durable"
+  ],
+  "scenario_count": 5,
+  "repetitions": 5,
+  "seed": 42,
+  "max_attempts": 2,
+  "failure_cases": [
+    "none",
+    "diagnose:1",
+    "collect_logs:1",
+    "collect_logs:2"
+  ],
+  "note": "Both runtimes use the deterministic heuristic, not the API LLM. Use the separate RCA evaluator for provider scoring."
+}
