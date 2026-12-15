@@ -68,7 +68,7 @@ See [findings and limitations](docs/findings.md) and [benchmark methodology](doc
 
 ## Quick start
 
-Requires [uv](https://docs.astral.sh/uv/), Python 3.12+, and the Temporal CLI for durable workflows. The published run was executed on Python 3.14.8 on macOS.
+Requires [uv](https://docs.astral.sh/uv/), Python 3.14+, and the Temporal CLI for durable workflows. The published run was executed on Python 3.14.8 on macOS.
 
 ```bash
 uv sync
